@@ -36,7 +36,7 @@ Playground = "https://obang.pub/cubehelix-studio/"
 dev = [
   "pytest==9.2.0",
   "ruff==0.17.8",
-  "mypy==2.4.1",
+  "mypy==2.5.0",
 ]
 
 [build-system]
